@@ -1,0 +1,24 @@
+/ salute-benessere-app
+├── index.html                   # Scheletro HTML (Entrypoint del browser)
+├── package.json                 # Gestione pacchetti e script di Build
+├── vite.config.ts               # Configurazione dell'ambiente di compilazione Vite
+├── tsconfig.json                # Configurazione del compilatore TypeScript
+├── /src                         # Cartella sorgente principale
+│   ├── main.tsx                 # Entrypoint JavaScript/TypeScript per l'inizializzazione
+│   ├── App.tsx                  # Gestore degli Stati principali e del Routing interno
+│   ├── types.ts                 # Definizioni dei Tipi e delle Interfacce di dati
+│   ├── index.css                # Foglio di stile CSS Globale (Punto di unione con Tailwind CSS)
+│   ├── /data                    # Database locali in formato TypeScript strutturato
+│   │   ├── blogData.ts          # Archivio Articoli Scientifici e Divulgativi
+│   │   └── dietPlans.ts         # Piani nutrizionali campione e schemi calorici
+│   └── /components              # Componenti modulari separati per funzionalità
+│       ├── Navigation.tsx       # Barra di navigazione responsive con effetto sfocatura
+│       ├── BMICalculator.tsx    # Calcolatore Bio-Metrico ed energetico integrato
+│       ├── DietPlanner.tsx      # Generatore interattivo di Dieta Personalizzata
+│       ├── WomenHealth.tsx      # Sincronizzatore ormonale e linee guida anti-aging
+│       ├── SeniorWellness.tsx   # Metodo Ogliastra per longevità e mobilità
+│       ├── Recipes.tsx          # Ricettario dinamico con filtri per calorie e ingredienti
+│       ├── BlogPage.tsx         # Portale di lettura editoriale con filtri tematici
+│       ├── ContactPage.tsx      # Modulo di contatto della redazione con validazione form
+│       ├── LegalPages.tsx       # Termini di servizio e informativa sulla Privacy
+│       └── AdPlaceholder.tsx    # Widget per l'integrazione di annunci pubblicitari
